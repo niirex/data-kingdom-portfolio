@@ -30,6 +30,14 @@ flowchart LR
 | **Step 3 · Prepare, verify, and track the data** | ORDER is the dependency-aware engineering layer. It sequences operations, lets users select a supported engine, checks readiness at handoffs, and records how each result was produced. The validated first workflow covers profiling, missingness checks, reviewed standardization, exact-key joins, and projection. |
 | **Downstream use · Put approved data to work** | The vision extends to analysis, reporting, and AI-assisted questions grounded in governed data. Existing retrieval and answer capabilities are foundations for that direction. The broader goal is to let users inspect a result’s source and approval context, then use what they learn to guide the next decision. |
 
+### One architecture, many organizations and teams
+
+Data Kingdom is designed to serve multiple organizations at the same time. Each organization has its own Data Kingdom, with its own users, organizational units, responsibilities, policies, and datasets. Organizational boundaries determine which records a person can access. Within an organization, assigned responsibilities and permissions determine what a person can do.
+
+Personnel can work simultaneously across different parts of the platform. An ingestion operator can register a source while a data engineer prepares another dataset, a reviewer evaluates readiness, and an analyst works with previously approved data. Independent work can proceed in parallel, while required approvals still gate the downstream operations that depend on them.
+
+The organizational model and governed API paths provide the foundation for this design. The concurrent, multi-organization operating model is part of the broader platform vision.
+
 ### The engineering scope
 
 The planned ORDER engine covers ten capabilities. They share the same organizational context and build on the acquisition and governance foundation.
