@@ -104,3 +104,46 @@ I also compared expected and observed balance changes by transaction type. Group
 
 **Stack**  
 PostgreSQL, SQL.
+
+
+## Governed AI foundation — December 2026
+
+The independent UDI project has progressed to a governed AI recommendation foundation, with automated regression and database integration validation. The work emphasizes evidence-based recommendations, authorization boundaries and human oversight. It remains under development; production AI execution and full security clearance are not claimed.
+
+## Customer Segmentation & Predictive Analytics
+
+**Portfolio project | Python, RFM analysis, clustering, Power BI**
+
+- Analyzed 5,878 customers and $17.7 million in transaction data.
+- Used recency, frequency and monetary value (RFM) features to characterize purchasing behavior and applied clustering to identify customer segments.
+- Used exploratory analysis and Power BI reporting to communicate behavioral patterns and potential retention and engagement opportunities.
+
+The analysis is intended to support business decisions; realized commercial impact and out-of-sample predictive performance are not established here.
+
+## Sales Performance & Business Intelligence
+
+**Portfolio project | SQL, Python, Power BI**
+
+- Compared sales across regions and product categories to investigate revenue trends and performance differences.
+- Developed KPI reporting and interactive dashboards for communicating business performance.
+- Related repository: [Retail Sales Analytics & Forecasting](https://github.com/niirex/latest-project).
+
+## Hospital Patient Data Analysis
+
+**Portfolio project | SQL, PostgreSQL, Tableau**
+
+- Used SQL aggregation and exploratory analysis to examine patient and operational data.
+- Developed analytical queries and Tableau visualizations to communicate findings.
+- No patient-level data is published in this overview.
+
+## Multimodal Retrieval-Augmented Generation (RAG)
+
+**Portfolio project | Python, AWS, generative AI**
+
+Explored a modular retrieval-augmented generation workflow involving content ingestion, semantic representation, retrieval, contextual augmentation and language-model responses. The project investigated how retrieved context can support AI answers across multiple information modalities. No benchmark or production deployment is claimed here.
+
+## About this portfolio
+
+Rexford Laryea Mensah — M.S. Computer Science (Data Science), Indiana State University, May 2026.
+
+These projects represent academic study, independent learning and hands-on development, including AI-assisted engineering. They are not claims of senior-level industry experience. Project summaries without linked implementation artifacts are based on prior project descriptions; source code, datasets and reproducible results have not been verified for those entries.
